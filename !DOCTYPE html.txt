@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Happy Birthday Billotan!</title>
+<style>
+  body {
+    background: url('https://user-gen-media-assets.s3.amazonaws.com/seedream_images/6bdfc72d-99ad-47e8-93d0-cdcb099c6bd0.png') no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    color: #800040;
+    text-align: center;
+    padding: 30px;
+  }
+  .message-box {
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 15px;
+    padding: 30px;
+    max-width: 600px;
+    margin: 50px auto;
+    box-shadow: 0 0 25px #ff00cc;
+  }
+  h1 {
+    font-size: 2.5em;
+    margin-bottom: 0;
+    color: #cc0066;
+  }
+  p {
+    font-size: 1.3em;
+    margin: 10px 0;
+  }
+  .emoji {
+    font-size: 1.8em;
+  }
+</style>
+</head>
+<body>
+  <div class="message-box">
+    <h1>Billotan ke liye special birthday surprise 🤫🎀</h1>
+    <p>Happy Birthday Jaan! 🎂🎉</p>
+    <p>Tum meri duniya ho, meri khushi ho.</p>
+    <p class="emoji">Jab milenge toh isse achha gift ribbon 🎀 laga kr dunga! 🌚🙈</p>
+    <p>Billotan, tumhari smile meri heartbeat hai ❤️</p>
+    <p>You're the only girl that rules my heart 💕</p>
+    <p>Llysm! Tum meri sabse pyari and naughty ladki ho 🤙🏻👅</p>
+    <p><strong>Billota tumhara hamesha saath hai, chahe duniya kuch bhi kahe 💖</strong></p>
+    <p class="emoji">🐱💕</p>
+  </div>
+</body>
+</html>

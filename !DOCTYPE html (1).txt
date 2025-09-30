@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Will You Be My Lugai Forever?</title>
+<style>
+  body {
+    background: url('https://user-gen-media-assets.s3.amazonaws.com/seedream_images/c23a28e2-cbb3-46f2-9861-6b22147bfe12.png') no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    color: #a6003e;
+    text-align: center;
+    padding: 30px;
+  }
+  .message-box {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    padding: 30px;
+    max-width: 600px;
+    margin: 50px auto;
+    box-shadow: 0 0 25px #ff3399;
+  }
+  h1 {
+    font-size: 2.3em;
+    margin-bottom: 10px;
+    color: #cc0066;
+  }
+  p {
+    font-size: 1.3em;
+    margin: 10px 0;
+  }
+  button {
+    font-size: 1.8em;
+    padding: 15px 40px;
+    background-color: #ff3399;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 0 15px #ff66b2;
+    margin-top: 20px;
+  }
+  button:hover {
+    background-color: #e60073;
+  }
+  .emoji {
+    font-size: 1.8em;
+  }
+</style>
+</head>
+<body>
+  <div class="message-box">
+    <h1>Billota, meri naughty queen! 🔥</h1>
+    <p>Jitna pyaar main tumse karta hoon, shayad shabdo mein bayan na ho paaye 💘</p>
+    <p>Ab thoda serious question bhi... 😊</p>
+    <p><strong>Do you like to be my lugai forever or not?</strong></p>
+    <p><em>(Par dhyaan rahe, 'Not' pe click mat karna, kyunki wahan kuch nahi hai! 😜)</em></p>
+    <button onclick="alert('Thank you meri jaan! You made my day 🤙🏻👅💖')">Yesss! 🤙🏻👅</button>
+    <p class="emoji">💕✨</p>
+    <p>Tum meri duniya ho, meri jaan, aur mera sab kuch! Ab milke aur bhi masti karenge 🤙🏻👅</p>
+  </div>
+</body>
+</html>
